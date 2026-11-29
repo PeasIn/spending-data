@@ -277,5 +277,6 @@
 {"id":1795953737009.2007,"amt":100,"cat":"Food","note":"memek","date":"2026-11-29","pay":"Cash","u":1795953737008},
 {"id":1795953750458.6687,"amt":50,"cat":"Food","note":"mekdi","date":"2026-11-29","pay":"Cash","u":1795953750458},
 {"id":1795966323754.7246,"type":"income","amt":5,"cat":"Funds","note":"ocean's payment","pay":"","date":"2026-11-29","u":1795966323754},
-{"id":1795966375697.908,"type":"income","amt":19,"cat":"Funds","note":"david's generous buy of an egg","pay":"","date":"2026-11-28","u":1795966375697}
+{"id":1795966375697.908,"type":"income","amt":19,"cat":"Funds","note":"david's generous buy of an egg","pay":"","date":"2026-11-28","u":1795966375697},
+{"id":1795966417387.9458,"type":"income","amt":1,"cat":"Funds","note":"washing machine finds","pay":"","date":"2026-11-29","u":1795966417387}
 ]}

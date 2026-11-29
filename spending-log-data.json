@@ -274,5 +274,6 @@
 {"id":1795946752034.8486,"type":"extra","amt":37,"cat":"Transport","note":"taoyuan linkou","date":"2026-11-29","pay":"學生證","u":1795949162406},
 {"id":1795946774469.6719,"type":"extra","amt":12,"cat":"Transport","note":"ntnu","date":"2026-11-29","pay":"學生證","u":1795946774469},
 {"id":1795951024576.3137,"amt":30,"cat":"Food","note":"mamake molen","date":"2026-11-29","pay":"Cash","u":1795951024576},
-{"id":1795953737009.2007,"amt":100,"cat":"Food","note":"memek","date":"2026-11-29","pay":"Cash","u":1795953737008}
+{"id":1795953737009.2007,"amt":100,"cat":"Food","note":"memek","date":"2026-11-29","pay":"Cash","u":1795953737008},
+{"id":1795953750458.6687,"amt":50,"cat":"Food","note":"mekdi","date":"2026-11-29","pay":"Cash","u":1795953750458}
 ]}

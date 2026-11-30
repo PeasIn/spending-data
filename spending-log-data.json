@@ -282,5 +282,6 @@
 {"id":1795966431032.0435,"amt":20,"cat":"Other","note":"laundry","date":"2026-11-29","pay":"Cash","u":1795966434639,"o":1},
 {"id":1796012363190.194,"amt":50,"cat":"Food","note":"egg pancake in this new restaurant","date":"2026-11-30","pay":"Cash","u":1796012363190},
 {"id":1796017213803.9683,"amt":10,"cat":"Food","note":"sevel tea egg","date":"2026-11-30","pay":"Cash","u":1796017213803},
-{"id":1796017225930.4153,"amt":35,"cat":"Food","note":"mi,","date":"2026-11-30","pay":"Cash","u":1796017225930}
+{"id":1796017225930.4153,"amt":35,"cat":"Food","note":"mi,","date":"2026-11-30","pay":"Cash","u":1796017225930},
+{"id":1796017242838.906,"amt":35,"cat":"Food","note":"mi cincau","date":"2026-11-30","pay":"Cash","u":1796017242838}
 ]}

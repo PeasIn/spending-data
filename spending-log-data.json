@@ -285,5 +285,6 @@
 {"id":1796018548460.1777,"amt":35,"cat":"Food","note":"protein milk","date":"2026-11-30","pay":"學生證","u":1796018548460},
 {"id":1796030281055.0022,"type":"income","amt":6,"cat":"Funds","note":"dave bought me coffee","pay":"","date":"2026-11-28","u":1796030281055},
 {"id":1796030304122.3945,"amt":24,"cat":"Food","note":"fuli's noodles","date":"2026-11-30","pay":"Cash","u":1796030304122},
-{"id":1796100891065.9797,"amt":36,"cat":"Food","note":"ovaltine","date":"2026-12-01","pay":"Cash","u":1796100891064}
+{"id":1796100891065.9797,"amt":36,"cat":"Food","note":"ovaltine","date":"2026-12-01","pay":"Cash","u":1796100891064},
+{"id":1796113692173.5579,"amt":45,"cat":"Groceries","note":"bread","date":"2026-12-01","pay":"Cash","u":1796113692173}
 ]}

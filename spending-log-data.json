@@ -290,5 +290,6 @@
 {"id":1796114602971.0613,"amt":10,"cat":"Food","note":"rice","date":"2026-12-01","pay":"Cash","u":1796114602971},
 {"id":1796117135034.3992,"amt":45,"cat":"Food","note":"jipai","date":"2026-12-01","pay":"Cash","u":1796117135034},
 {"id":1796126169616.313,"type":"extra","amt":175,"cat":"Shopping","note":"thingamabob","date":"2026-12-01","pay":"Cash","u":1796126169616},
-{"id":1796188536890.3801,"amt":100,"cat":"Food","note":"mi cincau","date":"2026-12-02","pay":"Cash","u":1796188536889}
+{"id":1796188536890.3801,"amt":100,"cat":"Food","note":"mi cincau","date":"2026-12-02","pay":"Cash","u":1796188536889},
+{"id":1796214471067.9543,"amt":75,"cat":"Food","note":"biandang","date":"2026-12-02","pay":"Cash","u":1796214471067}
 ]}

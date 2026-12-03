@@ -292,6 +292,6 @@
 {"id":1796126169616.313,"type":"extra","amt":175,"cat":"Shopping","note":"thingamabob","date":"2026-12-01","pay":"Cash","u":1796126169616},
 {"id":1796188536890.3801,"amt":100,"cat":"Food","note":"mi cincau","date":"2026-12-02","pay":"Cash","u":1796188536889},
 {"id":1796214471067.9543,"amt":75,"cat":"Food","note":"biandang","date":"2026-12-02","pay":"Cash","u":1796214471067},
-{"id":1796272530361.5256,"amt":20,"cat":"Other","note":"laundry","date":"2026-12-03","pay":"Cash","u":1796272530361},
-{"id":1796272555681.6904,"amt":100,"cat":"Food","note":"mi cincau","date":"2026-12-03","pay":"Cash","u":1796272555681}
+{"id":1796272530361.5256,"amt":20,"cat":"Other","note":"laundry","date":"2026-12-03","pay":"Cash","u":1796272559780,"o":0},
+{"id":1796272555681.6904,"amt":100,"cat":"Food","note":"mi cincau","date":"2026-12-03","pay":"Cash","u":1796272559780,"o":1}
 ]}

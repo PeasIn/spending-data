@@ -304,5 +304,6 @@
 {"id":1796382433601.8064,"type":"extra","amt":190,"cat":"Shopping","note":"thingamajig","date":"2026-12-02","pay":"Cash","u":1796382437775},
 {"id":1796442898741.9688,"amt":12,"cat":"Transport","note":"to memeke","date":"2026-12-05","pay":"學生證","u":1796442898740},
 {"id":1796443902812.7375,"amt":35,"cat":"Food","note":"gorengan","date":"2026-12-05","pay":"Cash","u":1796445562939},
-{"id":1796443915188.908,"amt":100,"cat":"Food","note":"memeke","date":"2026-12-05","pay":"Cash","u":1796443915188}
+{"id":1796443915188.908,"amt":100,"cat":"Food","note":"memeke","date":"2026-12-05","pay":"Cash","u":1796443915188},
+{"id":1796450370179.4297,"type":"extra","amt":330,"cat":"Groceries","note":"the nut of a pea","date":"2026-12-05","pay":"Cash","u":1796450370179}
 ]}

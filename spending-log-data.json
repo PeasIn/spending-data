@@ -302,5 +302,6 @@
 {"id":1796366388319.9856,"amt":18,"cat":"Transport","note":"yuanshan","date":"2026-12-04","pay":"學生證","u":1796376219533,"o":0},
 {"id":1796371364006.9768,"amt":24,"cat":"Transport","note":"ntnu","date":"2026-12-04","pay":"學生證","u":1796371364006},
 {"id":1796382433601.8064,"type":"extra","amt":190,"cat":"Shopping","note":"thingamajig","date":"2026-12-02","pay":"Cash","u":1796382437775},
-{"id":1796442898741.9688,"amt":12,"cat":"Transport","note":"to memeke","date":"2026-12-05","pay":"學生證","u":1796442898740}
+{"id":1796442898741.9688,"amt":12,"cat":"Transport","note":"to memeke","date":"2026-12-05","pay":"學生證","u":1796442898740},
+{"id":1796443902812.7375,"amt":50,"cat":"Food","note":"gorengan","date":"2026-12-05","pay":"Cash","u":1796443902812}
 ]}

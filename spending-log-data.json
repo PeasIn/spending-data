@@ -311,5 +311,6 @@
 {"id":1796535156665.3699,"amt":11,"cat":"Food","note":"egg","date":"2026-12-06","pay":"Cash","u":1796535156664},
 {"id":1796537647260.4788,"amt":49,"cat":"Food","note":"coco","date":"2026-12-06","pay":"Cash","u":1796537647260},
 {"id":1796538348523.2131,"type":"income","amt":1,"cat":"Funds","note":"ground founds","pay":"","date":"2026-12-06","u":1796538348523},
-{"id":1796546339408.2515,"type":"extra","amt":1700,"cat":"Shopping","note":"david's stuff bought","date":"2026-12-06","pay":"Cash","u":1796546339408}
+{"id":1796546339408.2515,"type":"extra","amt":1700,"cat":"Shopping","note":"david's stuff bought","date":"2026-12-06","pay":"Cash","u":1796546339408},
+{"id":1796571675270.2998,"amt":30,"cat":"Other","note":"laundry","date":"2026-12-06","pay":"Cash","u":1796571675269}
 ]}

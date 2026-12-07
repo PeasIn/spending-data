@@ -314,5 +314,6 @@
 {"id":1796546339408.2515,"type":"extra","amt":1700,"cat":"Shopping","note":"david's stuff bought","date":"2026-12-06","pay":"Cash","u":1796546339408},
 {"id":1796571675270.2998,"amt":30,"cat":"Other","note":"laundry","date":"2026-12-06","pay":"Cash","u":1796571675269},
 {"id":1796616866343.6396,"amt":75,"cat":"Food","note":"omurice","date":"2026-12-07","pay":"Cash","u":1796616866340},
-{"id":1796641834547.581,"amt":24,"cat":"Transport","note":"joyce's clothes","date":"2026-12-07","pay":"學生證","u":1796641834547}
+{"id":1796641834547.581,"amt":24,"cat":"Transport","note":"joyce's clothes","date":"2026-12-07","pay":"學生證","u":1796641834547},
+{"id":1796644133482.083,"type":"extra","amt":390,"cat":"Shopping","note":"shirt","date":"2026-12-07","pay":"Cash","u":1796644133482}
 ]}

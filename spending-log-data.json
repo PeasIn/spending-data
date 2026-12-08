@@ -318,5 +318,6 @@
 {"id":1796644133482.083,"type":"extra","amt":390,"cat":"Shopping","note":"shirt","date":"2026-12-07","pay":"Cash","u":1796644133482},
 {"id":1796644949204.5764,"amt":18,"cat":"Transport","note":"back","date":"2026-12-07","pay":"學生證","u":1796699437413},
 {"id":1796703165143.5483,"amt":100,"cat":"Food","note":"mi cincau","date":"2026-12-08","pay":"Cash","u":1796703165142},
-{"id":1796703172317.9429,"amt":66,"cat":"Food","note":"indomie","date":"2026-12-08","pay":"Cash","u":1796703172317}
+{"id":1796703172317.9429,"amt":66,"cat":"Food","note":"indomie","date":"2026-12-08","pay":"Cash","u":1796703172317},
+{"id":1796718793162.716,"amt":43,"cat":"Other","note":"one of the two pieces of the bed project","date":"2026-12-08","pay":"Cash","u":1796718793162}
 ]}

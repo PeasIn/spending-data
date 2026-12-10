@@ -325,5 +325,6 @@
 {"id":1796820466547.0515,"amt":12,"cat":"Transport","note":"","date":"2026-12-09","pay":"學生證","u":1796820466547},
 {"id":1796823524862.648,"amt":44,"cat":"Groceries","note":"indomies","date":"2026-12-09","pay":"Cash","u":1796823524862},
 {"id":1796869009220.5742,"amt":202,"cat":"Other","note":"curtains(two of two for the bed project)","date":"2026-12-09","pay":"Cash","u":1796869046693},
-{"id":1796894050119.204,"amt":100,"cat":"Food","note":"mi cincau","date":"2026-12-10","pay":"Cash","u":1796894050118}
+{"id":1796894050119.204,"amt":100,"cat":"Food","note":"mi cincau","date":"2026-12-10","pay":"Cash","u":1796894050118},
+{"id":1796894063549.251,"amt":45,"cat":"Groceries","note":"bread","date":"2026-12-10","pay":"Cash","u":1796894063549}
 ]}

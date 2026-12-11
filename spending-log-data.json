@@ -328,5 +328,6 @@
 {"id":1796894050119.204,"amt":100,"cat":"Food","note":"mi cincau","date":"2026-12-10","pay":"Cash","u":1796894050118},
 {"id":1796894063549.251,"amt":45,"cat":"Groceries","note":"bread","date":"2026-12-10","pay":"Cash","u":1796894063549},
 {"id":1796894079461.565,"amt":85,"cat":"Food","note":"jipai","date":"2026-12-10","pay":"Cash","u":1796894079461},
-{"id":1796957203743.3594,"amt":5,"cat":"Other","note":"ivan robbed me","date":"2026-12-11","pay":"Cash","u":1796957203743}
+{"id":1796957203743.3594,"amt":5,"cat":"Other","note":"ivan robbed me","date":"2026-12-11","pay":"Cash","u":1796957203743},
+{"id":1796985881143.9836,"amt":90,"cat":"Food","note":"fried rice","date":"2026-12-11","pay":"Cash","u":1796985881143}
 ]}

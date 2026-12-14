@@ -339,5 +339,6 @@
 {"id":1797158345833.516,"amt":18,"cat":"Food","note":"ez","date":"2026-12-13","pay":"Cash","u":1797158345833},
 {"id":1797166282816.1863,"amt":30,"cat":"Other","note":"laundry","date":"2026-12-13","pay":"Cash","u":1797166282815},
 {"id":1797238778582.641,"amt":24,"cat":"Food","note":"indomies","date":"2026-12-14","pay":"Cash","u":1797238778582},
-{"id":1797238789012.2607,"amt":10,"cat":"Food","note":"hot chocolate","date":"2026-12-14","pay":"Cash","u":1797238789012}
+{"id":1797238789012.2607,"amt":10,"cat":"Food","note":"hot chocolate","date":"2026-12-14","pay":"Cash","u":1797238789012},
+{"id":1797239830130.8103,"amt":75,"cat":"Food","note":"biandang","date":"2026-12-14","pay":"Cash","u":1797239830130}
 ]}

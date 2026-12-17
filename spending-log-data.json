@@ -351,5 +351,6 @@
 {"id":1797409604869.5547,"amt":24,"cat":"Food","note":"indomies","date":"2026-12-16","pay":"Cash","u":1797409604869},
 {"id":1797513566284.9932,"amt":100,"cat":"Food","note":"biandang","date":"2026-12-17","pay":"Cash","u":1797513566283},
 {"id":1797513575360.386,"amt":24,"cat":"Food","note":"indomie","date":"2026-12-17","pay":"Cash","u":1797513575360},
-{"id":1797513594984.6072,"amt":100,"cat":"Other","note":"jiantoufa","date":"2026-12-17","pay":"Cash","u":1797513594984}
+{"id":1797513594984.6072,"amt":100,"cat":"Other","note":"jiantoufa","date":"2026-12-17","pay":"Cash","u":1797513594984},
+{"id":1797513631356.1384,"type":"extra","amt":95,"cat":"Shopping","note":"kola kids fo home","date":"2026-12-17","pay":"Cash","u":1797513631356}
 ]}

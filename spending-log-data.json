@@ -352,5 +352,6 @@
 {"id":1797513566284.9932,"amt":100,"cat":"Food","note":"biandang","date":"2026-12-17","pay":"Cash","u":1797513566283},
 {"id":1797513575360.386,"amt":24,"cat":"Food","note":"indomie","date":"2026-12-17","pay":"Cash","u":1797513575360},
 {"id":1797513594984.6072,"amt":100,"cat":"Other","note":"jiantoufa","date":"2026-12-17","pay":"Cash","u":1797513594984},
-{"id":1797513669969.8047,"type":"extra","amt":223,"cat":"Shopping","note":"mama's coffee","date":"2026-12-17","pay":"Cash","u":1797513669969}
+{"id":1797513669969.8047,"type":"extra","amt":223,"cat":"Shopping","note":"mama's coffee","date":"2026-12-17","pay":"Cash","u":1797513669969},
+{"id":1797564071795.8438,"type":"extra","amt":97,"cat":"Shopping","note":"snacks for home","date":"2026-12-18","pay":"Cash","u":1797564071795}
 ]}

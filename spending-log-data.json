@@ -355,5 +355,6 @@
 {"id":1797513669969.8047,"type":"extra","amt":223,"cat":"Shopping","note":"mama's coffee","date":"2026-12-17","pay":"Cash","u":1797513669969},
 {"id":1797564071795.8438,"type":"extra","amt":97,"cat":"Shopping","note":"snacks for home","date":"2026-12-18","pay":"Cash","u":1797564071795},
 {"id":1797564114402.2925,"type":"extra","amt":125,"cat":"Shopping","note":"digestives... 2 is 170... fuck","date":"2026-12-18","pay":"Cash","u":1797564114402},
-{"id":1797580621621.0254,"amt":88,"cat":"Groceries","note":"indomies","date":"2026-12-18","pay":"Cash","u":1797580621620}
+{"id":1797580621621.0254,"amt":88,"cat":"Groceries","note":"indomies","date":"2026-12-18","pay":"Cash","u":1797580621620},
+{"id":1797580646082.5457,"amt":60,"cat":"Food","note":"mi cincau","date":"2026-12-18","pay":"Cash","u":1797580646082}
 ]}

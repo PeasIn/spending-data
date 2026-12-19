@@ -364,7 +364,7 @@
 {"id":1797686819212.2266,"type":"extra","amt":37,"cat":"Transport","note":"otw home","date":"2026-12-19","pay":"學生證","u":1797686827658},
 {"id":1797686845507.6655,"type":"extra","amt":12,"cat":"Transport","note":"fenliao rd.","date":"2026-12-19","pay":"學生證","u":1797686845507},
 {"id":1797686867899.0518,"amt":130,"cat":"Food","note":"malatang","date":"2026-12-19","pay":"Cash","u":1797686867898},
-{"id":1797721112513.353,"amt":20,"cat":"Food","note":"bakpao 🤤🤤🤤","date":"2026-12-20","pay":"Cash","u":1797721146430,"o":0},
+{"id":1797721112513.353,"amt":40,"cat":"Food","note":"bakpao 🤤🤤🤤","date":"2026-12-20","pay":"Cash","u":1797724107349,"o":0},
 {"id":1797721141787.3691,"type":"topup","card":"學生證","amt":500,"cat":"Top-up","pay":"學生證","date":"2026-12-20","u":1797721146430,"o":1},
 {"id":1797721625832.3923,"type":"extra","amt":12,"cat":"Transport","note":"medical building","date":"2026-12-20","pay":"Cash","u":1797721625832},
 {"id":1797721642646.385,"type":"extra","amt":37,"cat":"Transport","note":"taoyuan","date":"2026-12-20","pay":"Cash","u":1797721642646}

@@ -359,5 +359,6 @@
 {"id":1797580646082.5457,"amt":60,"cat":"Food","note":"mi cincau","date":"2026-12-18","pay":"Cash","u":1797580650230,"o":1},
 {"id":1797657769373.7773,"type":"extra","amt":12,"cat":"Transport","note":"madical building","date":"2026-12-19","pay":"學生證","u":1797657778362},
 {"id":1797657810243.5757,"type":"extra","amt":37,"cat":"Transport","note":"work","date":"2026-12-19","pay":"學生證","u":1797657822076},
-{"id":1797657858710.6982,"amt":100,"cat":"Food","note":"work biandang","date":"2026-12-19","pay":"Cash","u":1797657858710}
+{"id":1797657858710.6982,"amt":100,"cat":"Food","note":"work biandang","date":"2026-12-19","pay":"Cash","u":1797657858710},
+{"id":1797657876578.1536,"amt":25,"cat":"Food","note":"honey bread cuz still hunger","date":"2026-12-19","pay":"Cash","u":1797657876578}
 ]}

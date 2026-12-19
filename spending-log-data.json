@@ -362,5 +362,6 @@
 {"id":1797657858710.6982,"amt":100,"cat":"Food","note":"work biandang","date":"2026-12-19","pay":"Cash","u":1797657858710},
 {"id":1797657876578.1536,"amt":25,"cat":"Food","note":"honey bread cuz still hunger","date":"2026-12-19","pay":"Cash","u":1797657876578},
 {"id":1797686819212.2266,"type":"extra","amt":37,"cat":"Transport","note":"otw home","date":"2026-12-19","pay":"學生證","u":1797686827658},
-{"id":1797686845507.6655,"type":"extra","amt":12,"cat":"Transport","note":"fenliao rd.","date":"2026-12-19","pay":"學生證","u":1797686845507}
+{"id":1797686845507.6655,"type":"extra","amt":12,"cat":"Transport","note":"fenliao rd.","date":"2026-12-19","pay":"學生證","u":1797686845507},
+{"id":1797686867899.0518,"amt":130,"cat":"Food","note":"malatang","date":"2026-12-19","pay":"Cash","u":1797686867898}
 ]}

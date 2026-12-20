@@ -370,5 +370,6 @@
 {"id":1797721642646.385,"type":"extra","amt":37,"cat":"Transport","note":"taoyuan","date":"2026-12-20","pay":"學生證","u":1797764036362,"o":3},
 {"id":1797744638841.292,"amt":25,"cat":"Food","note":"honey bred 🤤","date":"2026-12-20","pay":"Cash","u":1797764036362,"o":2},
 {"id":1797763979749.8376,"type":"extra","amt":37,"cat":"Transport","note":"station","date":"2026-12-20","pay":"學生證","u":1797764036362,"o":1},
-{"id":1797764018108.9329,"type":"extra","amt":12,"cat":"Transport","note":"fenliao rd.","date":"2026-12-20","pay":"學生證","u":1797764036362,"o":0}
+{"id":1797764018108.9329,"type":"extra","amt":12,"cat":"Transport","note":"fenliao rd.","date":"2026-12-20","pay":"學生證","u":1797764036362,"o":0},
+{"id":1797771351801.9387,"amt":100,"cat":"Food","note":"mi cincau","date":"2026-12-20","pay":"Cash","u":1797771351801}
 ]}

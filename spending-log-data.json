@@ -381,5 +381,6 @@
 {"id":1797911870055.6045,"amt":30,"cat":"Groceries","note":"monster, keep it hidden","date":"2026-12-22","pay":"Cash","u":1797911870054},
 {"id":1797921843576.4517,"amt":10,"cat":"Other","note":"dave's debt","date":"2026-12-22","pay":"Cash","u":1797921843576},
 {"id":1797933679495.7024,"amt":95,"cat":"Food","note":"mi cincau","date":"2026-12-22","pay":"Cash","u":1797933692441},
-{"id":1797933716410.6233,"type":"income","amt":5,"cat":"Funds","note":"steve's too fucking rich to accept the change","pay":"","date":"2026-12-22","u":1797933716410}
+{"id":1797933716410.6233,"type":"income","amt":5,"cat":"Funds","note":"steve's too fucking rich to accept the change","pay":"","date":"2026-12-22","u":1797933716410},
+{"id":1797951973073.7676,"amt":35,"cat":"Food","note":"protein milk 😋🤤","date":"2026-12-22","pay":"Cash","u":1797951973073}
 ]}

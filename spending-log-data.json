@@ -384,5 +384,6 @@
 {"id":1797951973073.7676,"amt":35,"cat":"Food","note":"protein milk 😋🤤","date":"2026-12-22","pay":"Cash","u":1797951973073},
 {"id":1797992131350.2065,"amt":61,"cat":"Groceries","note":"noodles","date":"2026-12-23","pay":"Cash","u":1797992131349},
 {"id":1797992259172.2588,"amt":23,"cat":"Groceries","note":"egg","date":"2026-12-23","pay":"Cash","u":1797992259172},
-{"id":1798027313287.0466,"type":"income","amt":15,"cat":"Funds","note":"steve buy me noodle","pay":"","date":"2026-12-23","u":1798027313287}
+{"id":1798027313287.0466,"type":"income","amt":15,"cat":"Funds","note":"steve buy me noodle","pay":"","date":"2026-12-23","u":1798027313287},
+{"id":1798027325418.6833,"amt":30,"cat":"Other","note":"laundry","date":"2026-12-23","pay":"Cash","u":1798027325418}
 ]}

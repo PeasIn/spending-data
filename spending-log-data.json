@@ -393,5 +393,6 @@
 {"id":1798093666202.733,"amt":79,"cat":"Food","note":"beer oopsie","date":"2026-12-24","pay":"Cash","u":1798093666202},
 {"id":1798096620562.5215,"amt":12,"cat":"Transport","note":"back","date":"2026-12-24","pay":"學生證","u":1798096620562},
 {"id":1798113430433.535,"amt":35,"cat":"Food","note":"protein milk","date":"2026-12-24","pay":"Cash","u":1798113430433},
-{"id":1798113461535.71,"type":"income","amt":27,"cat":"Funds","note":"steve bought me leftovers bread","pay":"","date":"2026-12-24","u":1798113461535}
+{"id":1798113461535.71,"type":"income","amt":27,"cat":"Funds","note":"steve bought me leftovers bread","pay":"","date":"2026-12-24","u":1798113461535},
+{"id":1798113506154.299,"amt":24,"cat":"Food","note":"steve buy me noodle","date":"2026-12-24","pay":"Cash","u":1798113506154}
 ]}

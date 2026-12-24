@@ -390,5 +390,6 @@
 {"id":1798036490411.9373,"amt":45,"cat":"Groceries","note":"45 tipen's bread","date":"2026-12-23","pay":"Cash","u":1798036490411},
 {"id":1798085855078.684,"amt":12,"cat":"Transport","note":"to hotpot","date":"2026-12-24","pay":"Cash","u":1798085855077},
 {"id":1798093641830.3838,"amt":127,"cat":"Food","note":"malatang","date":"2026-12-24","pay":"Cash","u":1798093641830},
-{"id":1798093666202.733,"amt":79,"cat":"Food","note":"beer oopsie","date":"2026-12-24","pay":"Cash","u":1798093666202}
+{"id":1798093666202.733,"amt":79,"cat":"Food","note":"beer oopsie","date":"2026-12-24","pay":"Cash","u":1798093666202},
+{"id":1798096620562.5215,"amt":12,"cat":"Transport","note":"back","date":"2026-12-24","pay":"學生證","u":1798096620562}
 ]}

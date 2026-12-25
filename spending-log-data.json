@@ -395,5 +395,6 @@
 {"id":1798113430433.535,"amt":35,"cat":"Food","note":"protein milk","date":"2026-12-24","pay":"Cash","u":1798113430433},
 {"id":1798113461535.71,"type":"income","amt":27,"cat":"Funds","note":"steve bought me leftovers bread","pay":"","date":"2026-12-24","u":1798113461535},
 {"id":1798113518041.2961,"type":"income","amt":24,"cat":"Funds","note":"steve buy me noodle","pay":"","date":"2026-12-24","u":1798113518041},
-{"id":1798172870820.434,"amt":45,"cat":"Food","note":"jangek 🤤","date":"2026-12-25","pay":"Cash","u":1798172870819}
+{"id":1798172870820.434,"amt":45,"cat":"Food","note":"jangek 🤤","date":"2026-12-25","pay":"Cash","u":1798172870819},
+{"id":1798172886975.6887,"amt":35,"cat":"Food","note":"protein milk","date":"2026-12-25","pay":"Cash","u":1798172886975}
 ]}
